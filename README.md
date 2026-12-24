@@ -16,7 +16,7 @@ This project analyzes the global distribution of UNESCO World Heritage Sites acr
 - `unesco_heritage_inequality_analysis.ipynb`: Python notebook containing the complete analysis and visualizations.
 
 ## Method
-1. Obtain the UNESCO World Heritage List dataset from UNESCO DataHub and save it as unesco_heritage_raw.csv.
+1. Obtain the UNESCO World Heritage List dataset from UNESCO DataHub and save it as `unesco_heritage_raw.csv`.
 2. Clean the dataset by processing geographic coordinates, removing records without valid coordinates, and removing duplicate records.
 3. Analyze the distribution of World Heritage Sites across UNESCO regions.
 4. Split and expand the participating countries for transboundary sites to examine country-site associations.
